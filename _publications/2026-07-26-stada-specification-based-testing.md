@@ -6,7 +6,7 @@ permalink: /publication/2026-07-26-stada-specification-based-testing
 excerpt: 'STADA systematically generates scenarios for testing autonomous driving agents from a formal specification expressed in temporal logic (LTLf), achieving more than 2x higher coverage than the best baseline while requiring far fewer simulations.'
 date: 2026-07-26
 venue: 'IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)'
-paperurl: 'https://arxiv.org/abs/2603.10940'
+paperurl: 'https://ieeexplore.ieee.org/document/11777118'
 citation: 'Joy Saha, Trey Woodlief, Sebastian Elbaum, Matthew B. Dwyer. "STADA: Specification-based Testing for Autonomous Driving Agents." <i>IROS</i>, 2026.'
 authors:
   - "Joy Saha"
