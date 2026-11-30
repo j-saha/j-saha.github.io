@@ -13,7 +13,7 @@ I am a Ph.D. student in Computer Science at the University of Virginia, where I 
 
 My own research broadly focuses on **autoformalization, formal methods, testing, and verification of software-intensive systems**. I am particularly interested in automatically translating natural-language requirements into formal specifications, such as temporal logic, and using those specifications to systematically test, verify, and analyze system behavior. I have applied these ideas in domains such as **autonomous vehicles**, while my broader goal is to develop general methods for making **software testing and verification more formally grounded, systematic, rigorous, and scalable**.
 
-For additional information, please see my [CV]({{ base_path }}/files/cv.pdf).
+<!-- For additional information, please see my [CV]({{ base_path }}/files/cv.pdf). -->
 
 News
 ======
